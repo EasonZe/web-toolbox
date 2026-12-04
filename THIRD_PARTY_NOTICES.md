@@ -74,7 +74,7 @@
 
 - [tinyglobby](https://github.com/SuperchupuDev/tinyglobby)（MIT）为构建工具提供路径匹配；`packages/glob-compat` 是本项目 MIT 许可的有限 API 适配层，不包含 fast-glob、micromatch 或 braces 的源码。
 - [argparse](https://github.com/nodeca/argparse) 2.0.1（Python-2.0）仅用于 Mammoth CLI 兼容；上游发布包附带许可证。网站浏览器转换路径不打包 CLI。
-- `@puppeteer/browsers` 3.2.4（Apache-2.0）及其 `modern-tar`（MIT）用于开发依赖的浏览器管理；Cloudflare Worker 保留原远程 Browser Rendering API。
+- `@cloudflare/puppeteer` 2.x（Apache-2.0）用于抖音 Worker 的远程 Browser Rendering，不再依赖本机浏览器下载模块 `@puppeteer/browsers`。
 
 间接依赖中还包含 BSD、ISC、BlueOak-1.0.0、CC-BY-4.0 等宽松或署名许可证。`sharp` 的可选平台二进制会带入 LGPL-3.0-or-later 的 `libvips` 包；`jszip` 可按 MIT 许可使用；`png-js` 的包元数据未填写 `license` 字段，但发布包附带 MIT License。完整审查结果见 `docs/dependency-audit.md`。
 

@@ -162,9 +162,6 @@
     "@huggingface/transformers": {
       "onnxruntime-node": "1.30.0"
     },
-    "@cloudflare/puppeteer": {
-      "@puppeteer/browsers": "3.2.4"
-    },
     "spin-wheel": {
       "canvas": "3.2.3"
     },
