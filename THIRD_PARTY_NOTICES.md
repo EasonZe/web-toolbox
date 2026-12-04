@@ -16,7 +16,7 @@
 | [pinyin-pro](https://github.com/zh-lx/pinyin-pro) 3.29.5 | 汉字拼音、声调、首字母和姓氏模式 | MIT |
 | [entities](https://github.com/fb55/entities) 8.1.0 | HTML 命名与数字实体编码解码，不执行 HTML | BSD-2-Clause |
 | [yaml](https://github.com/eemeli/yaml) 2.9.1 | YAML 1.2 配置解析与序列化，限制别名与转换类型 | ISC |
-| [cron-parser](https://github.com/harrisiirak/cron-parser) 5.10.5 / Luxon 3.7.2 | Cron 解析、时区与后续时间预览 | MIT |
+| [cron-parser](https://github.com/harrisiirak/cron-parser) 5.10.7 / Luxon 3.7.2 | Cron 解析、时区与后续时间预览 | MIT |
 | [file-type](https://github.com/sindresorhus/file-type) 22.3.0 | 二进制文件头识别，不执行文件 | MIT |
 | [Pixelmatch](https://github.com/mapbox/pixelmatch) 8.0.0 | 原尺寸图片视觉像素差异比较 | ISC |
 | [ipaddr.js](https://github.com/whitequark/ipaddr.js) 2.5.0 | IPv4 / IPv6 严格地址解析与标准化 | MIT |
