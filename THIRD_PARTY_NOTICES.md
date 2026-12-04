@@ -136,6 +136,6 @@
 
 ## 更新要求
 
-- 开发工具的 minimatch 使用项目内兼容入口，匹配逻辑委托给未经修改的 minimatch 11.0.1（ISC，npm 别名 `minimatch-engine`），兼容旧插件的可调用 CommonJS API。仅在构建与检查时使用，不打包到网站；上游许可保留在安装包中。安全说明见 [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)。
+- 开发工具的 minimatch 使用项目内兼容入口，匹配逻辑委托给未经修改的 minimatch 11.0.10（ISC，npm 别名 `minimatch-engine`），兼容旧插件的可调用 CommonJS API。仅在构建与检查时使用，不打包到网站；上游许可保留在安装包中。安全说明见 [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)。
 
 新增或升级第三方依赖时，应检查其许可证与分发要求，更新本文件，并确保构建产物包含必须随附的许可证文本。
