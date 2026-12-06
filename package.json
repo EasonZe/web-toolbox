@@ -50,7 +50,7 @@
     "@codemirror/view": "^6.44.2",
     "@cortex-js/compute-engine": "0.151.0",
     "@fix-webm-duration/fix": "^1.0.1",
-    "@huggingface/transformers": "3.8.1",
+    "@huggingface/transformers": "4.3.2",
     "@mediabunny/mp3-encoder": "^1.66.5",
     "@morsecodeapp/morse": "^0.2.0",
     "@paddleocr/paddleocr-js": "0.4.2",
